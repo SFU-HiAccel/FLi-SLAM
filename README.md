@@ -168,7 +168,14 @@ Finally, run LIO-SAM with their instructions. Note, to save output trajectory in
 If you use FLi-SLAM or find our work helpful in your research, please consider citing our work. The citation is as follows:
 
 ```
-TODO: Add Citation
+@inproceedings{xue2026flislam,
+  author    = {Xue, Zhong Jia and Lu, Alec and Fang, Zhenman},
+  title     = {{FLi-SLAM}: Algorithm Hardware Codesign for Iterative Closest Point Registration in {3D} {LiDAR} {SLAM}},
+  booktitle = {2026 International Conference on Field-Programmable Technology (FPT)},
+  year      = {2026},
+  address   = {Honolulu, HI, USA},
+  note      = {Accepted for publication}
+}
 ```
 
 Also please consider citing LIO-SAM, as our work is based on their work:
