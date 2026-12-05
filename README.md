@@ -173,18 +173,3 @@ If you use FLi-SLAM or find our work helpful in your research, please consider c
   note      = {Accepted for publication}
 }
 ```
-
-Also please consider citing LIO-SAM, as our work is based on their work:
-
-```
-@inproceedings{liosam2020shan,
-  title={LIO-SAM: Tightly-coupled Lidar Inertial Odometry via Smoothing and Mapping},
-  author={Shan, Tixiao and Englot, Brendan and Meyers, Drew and Wang, Wei and Ratti, Carlo and Rus Daniela},
-  booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
-  pages={5135-5142},
-  year={2020},
-  organization={IEEE}
-}
-```
-
-
