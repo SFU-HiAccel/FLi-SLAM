@@ -3,15 +3,11 @@
 ### <u>F</u>PGA-based algorithm/hardware codesign for the entire point-to-feature based iterative closest point (ICP) registration process in 3D <u>Li</u>DAR <u>SLAM</u>
 
 
-FLi-SLAM is an <b>F</b>PGA-based algorithm and hardware codesign for the complete point-to-feature based iterative closest point (ICP) registration process used in 3D <b>Li</b>DAR <b>SLAM</b>. To overcome major performance bottlenecks, this project implements a fully pipelined approximate KDTree on chip to maximize data reuse, an accuracy-preserving KNN pruning algorithm, and a high-throughput exact KNN hardware design. It also optimizes the point-to-feature calculations by introducing a specialized hardware codesign for the complex QR and Eigen decomposition modules.
+FLi-SLAM is an <b>F</b>PGA-based algorithm and hardware codesign for the complete point-to-feature based iterative closest point (ICP) registration process used in 3D <b>Li</b>DAR <b>SLAM</b>. To overcome major performance bottlenecks, this project implements a fully pipelined approximate KDTree on chip with delayed processing to maximize data reuse, an accuracy-preserving KNN pruning algorithm, and a high-throughput exact KNN hardware design. It also optimizes the point-to-feature calculations by introducing a specialized hardware codesign for the complex QR and Eigen decomposition modules.
 
 Evaluated using the open-source LIO-SAM LiDAR datasets on the AMD/Xilinx ZCU102 embedded FPGA board, FLi-SLAM achieves a 56.4x speedup over a quad-core ARM A53 CPU and a 22.9x speedup over an NVIDIA Jetson Orin Nano GPU.
 
-Additionally, to alleviate the point cloud downsampling pre-processing bottleneck, we couple FLi-SLAM with a dedicated voxel grid downsampling accelerator featuring a
-novel tiling strategy on the CPU and stall-free cuckoo hashing on the FPGA.
-For the downsampling stage specifically, our heterogeneous architecture
-achieves up to a 3.2x speedup over the software baseline.
-
+Additionally, to alleviate the point cloud downsampling pre-processing bottleneck, we couple FLi-SLAM with a dedicated voxel grid downsampling accelerator featuring a novel tiling strategy on the CPU and stall-free cuckoo hashing on the FPGA. For the downsampling stage specifically, our heterogeneous architecture achieves up to a 3.2x speedup over the software baseline.
 
 <div align="center">
 <img src="./Assets/fli-slam-overall.png" alt="FLi-SLAM Diagram" width="500">
